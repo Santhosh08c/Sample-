@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice &amp; Saffron | Authentic Dining</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background-color: #fafafa;
+    }
+
+    /* Navigation Bar */
+    header {
+      background-color: #1f1f1f;
+      color: #fff;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #e67e22;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e67e22;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                  url('https://unsplash.com') center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      max-width: 600px;
+    }
+
+    .btn {
+      background-color: #e67e22;
+      color: #fff;
+      padding: 12px 28px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #d35400;
+    }
+
+    /* Sections General */
+    section {
+      padding: 60px 10%;
+    }
+
+    h2.section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      color: #222;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .menu-item {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .menu-info h3 {
+      font-size: 1.2rem;
+      margin-bottom: 5px;
+      color: #1f1f1f;
+    }
+
+    .menu-info p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #e67e22;
+      font-size: 1.1rem;
+      margin-left: 15px;
+    }
+
+    /* About Section */
+    .about {
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: 0 auto;
+      color: #555;
+      font-size: 1.05rem;
+    }
+
+    /* Reservation Form */
+    .reservation-form {
+      max-width: 500px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .reservation-form input, 
+    .reservation-form select {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1f1f1f;
+      color: #ccc;
+      text-align: center;
+      padding: 25px 10%;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2.2rem; }
+      header { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <a href="#" class="logo">Spice &amp; Saffron</a>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reserve">Book a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section id="home" class="hero">
+    <h1>Fresh Flavors, Crafted Daily</h1>
+    <p>Experience authentic culinary traditions made with locally sourced ingredients in a warm, welcoming atmosphere.</p>
+    <a href="#reserve" class="btn">Reserve a Table</a>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2 class="section-title">Our Signature Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="menu-info">
+          <h3>Paneer Tikka Masala</h3>
+          <p>Char-grilled cottage cheese cubes simmered in a rich, spiced tomato and cream gravy.</p>
+        </div>
+        <span class="price">₹320</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-info">
+          <h3>Hyderabadi Dum Biryani</h3>
+          <p>Fragrant basmati rice slow-cooked with aromatic whole spices, herbs, and caramelized onions.</p>
+        </div>
+        <span class="price">₹380</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-info">
+          <h3>Garlic Butter Naan Basket</h3>
+          <p>Assorted freshly baked tandoori flatbreads brushed with roasted garlic butter.</p>
+        </div>
+        <span class="price">₹140</span>
+      </div>
+      <div class="menu-item">
+        <div class="menu-info">
+          <h3>Mango Lassi Cheesecake</h3>
+          <p>Creamy cardamom-infused cheesecake topped with sweet Alphonso mango glaze.</p>
+        </div>
+        <span class="price">₹220</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2 class="section-title">Our Story</h2>
+    <p>Founded with a passion for bringing people together over great food, Spice &amp; Saffron blends time-honored recipes with modern presentation. Every dish is prepared to order using hand-ground spices and fresh farm produce.</p>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reserve">
+    <h2 class="section-title">Book a Table</h2>
+    <form class="reservation-form" onsubmit="event.preventDefault(); alert('Table reservation request submitted!');">
+      <input type="text" placeholder="Your Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="date" required>
+      <select required>
+        <option value="">Number of Guests</option>
+        <option value="2">2 People</option>
+        <option value="4">4 People</option>
+        <option value="6">6 People</option>
+        <option value="8+">8+ People</option>
+      </select>
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Spice &amp; Saffron Restaurant</strong></p>
+    <p>123 Culinary Avenue, Food District | Open Daily: 11:00 AM – 11:00 PM</p>
+    <p>&copy; 2026 Spice &amp; Saffron. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
